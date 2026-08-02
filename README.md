@@ -2,10 +2,9 @@
 
 Ingeniero de Sistemas (2006) con 19 años de experiencia en soporte, desarrollo web y automatización de procesos. Actualmente en transición hacia **desarrollo backend con Python y FastAPI**, construyendo APIs  REST y aplicaciones con buenas prácticas de arquitectura.
 
-- 🔭 Backend en PHP/MySQL → migrando a **Python / FastAPI**
+- 🔭 Backend en PHP/MySQL | Python/FastAPI
 - 🌱 Aprendiendo arquitectura hexagonal, APIs REST y Docker
 - 💧 Mira mi proyecto de Machine Learning: [calidad-del-agua](https://github.com/joseduquedev/calidad-del-agua) — app en producción con Streamlit + DataRobot
-- ⚙️ Experiencia también en Power Apps / Power Automate y gestión de plataformas WordPress/Shopify
 - 📍 Envigado, Colombia
 - 📫 Contáctame: duque.castiblanco@gmail.com
 
